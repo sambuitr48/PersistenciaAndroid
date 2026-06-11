@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew :app:checkDebugAarMetadata --stacktrace)",
+      "Bash(./gradlew :app:checkDebugAarMetadata)",
+      "Bash(./gradlew :app:compileDebugKotlin)"
+    ]
+  }
+}
